@@ -29,7 +29,8 @@ async function api(path, options={}) {
 function render() {
  if(!data) return;
  window.sifcDashboardConnected=true;
- const source=$('#dashboard-source'); if(source) source.textContent='Datos actuales de la API local · '+new Date().toLocaleTimeString('es-PE',{timeZone:'America/Lima'})+' (Lima).';
+ if(data.worker_enabled===false){$('#new-certificate').disabled=true; $('#new-certificate').textContent='Demostración · emisión desactivada'; $('#new-certificate').title='Consulta y verifica los certificados ya emitidos.';}
+ const source=$('#dashboard-source'); if(source) source.textContent='Datos actuales de la API del servidor · '+new Date().toLocaleTimeString('es-PE',{timeZone:'America/Lima'})+' (Lima).';
  const c=data.counts, total=Object.values(c).reduce((a,b)=>a+b,0);
  $('#stat-total').textContent=total; $('#nav-count').textContent=total; $('#stat-prepared').textContent=c.prepared||0; $('#stat-issued').textContent=c.issued||0;
  $('#stat-mode').textContent=modes[data.mode]||data.mode;

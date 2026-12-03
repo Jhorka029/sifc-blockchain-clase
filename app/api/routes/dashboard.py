@@ -36,6 +36,7 @@ def dashboard(
         items.append(item)
     return {
         "mode": settings.issuance_mode,
+        "worker_enabled": settings.worker_enabled,
         "counts": {row["status"]: row["count"] for row in counts},
         "certificates": items,
         "limit": 100,
