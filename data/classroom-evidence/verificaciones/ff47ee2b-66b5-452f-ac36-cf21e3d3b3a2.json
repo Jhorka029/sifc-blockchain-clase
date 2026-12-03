@@ -1,0 +1,60 @@
+{
+  "certificate_id": "ff47ee2b-66b5-452f-ac36-cf21e3d3b3a2",
+  "network": "bitcoin_testnet3",
+  "checked_at": "2026-10-29T17:48:07.584525+00:00",
+  "valid": true,
+  "checks": [
+    {
+      "id": "format",
+      "label": "Documento registrado",
+      "status": "pass",
+      "detail": "Identificador y contextos del documento registrado"
+    },
+    {
+      "id": "document_hash",
+      "label": "Integridad del contenido",
+      "status": "pass",
+      "detail": "Hash recalculado: 0b8a63d434cafcadd189c99bd380bd66c7f6e27b15f39c3ba3d8e3cdf69bf74f"
+    },
+    {
+      "id": "merkle",
+      "label": "Pertenencia al arbol de Merkle",
+      "status": "pass",
+      "detail": "Raiz calculada: 82fd6742b76a3a8c272234fbfbaada5646dfe5e144d8f8adfdf9a0620198c074"
+    },
+    {
+      "id": "network",
+      "label": "Red publica de pruebas",
+      "status": "pass",
+      "detail": "Solo Bitcoin Testnet3; las pruebas mockchain no son validas"
+    },
+    {
+      "id": "anchor",
+      "label": "Raiz registrada en Bitcoin",
+      "status": "pass",
+      "detail": "OP_RETURN contiene exactamente la raiz de Merkle"
+    },
+    {
+      "id": "signatures",
+      "label": "Firmas de la transaccion",
+      "status": "pass",
+      "detail": "Firmas Bitcoin comprobadas sobre la transaccion y sus salidas previas"
+    },
+    {
+      "id": "confirmations",
+      "label": "Confirmaciones de red",
+      "status": "pass",
+      "detail": "8 confirmaciones"
+    },
+    {
+      "id": "issuer",
+      "label": "Emisor publico autorizado",
+      "status": "pass",
+      "detail": "Perfil HTTPS, metodo autorizado y direccion que firma la transaccion"
+    }
+  ],
+  "transaction_id": "f8bb9b60c9fe53a4f18bcb6b0b320bcac05b396516f80bb32d35a6e7e9257173",
+  "confirmations": 8,
+  "scope": "Integridad, Merkle, anclaje, firmas Bitcoin y emisor configurado. No valida la aprobacion academica ni revocacion.",
+  "provider": "https://blockstream.info/testnet/api"
+}

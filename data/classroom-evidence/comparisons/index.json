@@ -1,0 +1,714 @@
+{
+  "generated_at": "2026-10-29T18:13:49.155453+00:00",
+  "fictional_data": true,
+  "cases": [
+    {
+      "id": "caso-1",
+      "certificate_id": "68e7d214-b8f9-4ddf-ba9e-3bfaf0f5457b",
+      "student": "Victor Navarro Demo",
+      "course": "Transacciones y verificacion en Bitcoin",
+      "field": "Nota final",
+      "before": "17.0",
+      "after": "20.0",
+      "original": {
+        "@context": [
+          "https://www.w3.org/2018/credentials/v1",
+          {
+            "completedOn": {
+              "@id": "urn:sifc:vocab:completedOn",
+              "@type": "http://www.w3.org/2001/XMLSchema#date"
+            },
+            "course": {
+              "@id": "urn:sifc:vocab:course"
+            },
+            "finalGrade": {
+              "@id": "urn:sifc:vocab:finalGrade",
+              "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+            },
+            "hours": {
+              "@id": "urn:sifc:vocab:hours",
+              "@type": "http://www.w3.org/2001/XMLSchema#integer"
+            },
+            "section": {
+              "@id": "urn:sifc:vocab:section"
+            }
+          },
+          {
+            "@vocab": "http://fallback.org/"
+          },
+          "https://w3id.org/security/data-integrity/v2",
+          "https://w3id.org/blockcerts/v3.1"
+        ],
+        "credentialSubject": {
+          "course": {
+            "completedOn": "2026-10-23",
+            "hours": 56,
+            "id": "urn:sifc:course:BC-104",
+            "name": "Transacciones y verificacion en Bitcoin",
+            "section": {
+              "id": "urn:sifc:section:DEMO-2026",
+              "name": "Exposicion academica - datos ficticios"
+            }
+          },
+          "finalGrade": "17.0",
+          "id": "urn:sifc:student:DEMO-2026-020",
+          "name": "Victor Navarro Demo"
+        },
+        "id": "urn:uuid:68e7d214-b8f9-4ddf-ba9e-3bfaf0f5457b",
+        "issuanceDate": "2026-10-29T17:42:56.062741Z",
+        "issuer": {
+          "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+          "name": "Laboratorio academico Blockchain - UNSM (demostracion)"
+        },
+        "name": "Certificado de aprobacion: Transacciones y verificacion en Bitcoin",
+        "proof": {
+          "created": "2026-10-29T17:43:27Z",
+          "cryptosuite": "merkle-proof-2019",
+          "id": "urn:uuid:f76ef6b2-a15a-41be-a1c8-74815cf6c3e4",
+          "proofPurpose": "assertionMethod",
+          "proofValue": "z4zvrPUULnHmaio3ME3aEdvc98dbhsk7PVrLcggdBMzjMPMmTYCjoQUxEkuJhLG2FThuW78G3eMdxhEHHiiWvaGKKBrGhnegqCw3KvxtVHbuAiZeVZJjw5WCQ1Yprv8N15ysGA6odjqsZd5rptcywJxi8Q48Cdhe9cgBLtAJ69UjpHATs44djEMbUtp9yPjqRYswcL3UKNce6DMVgHmYhm4BoZT8P8W4kKGPUt8eJYMf9QpBGUgKmeespKAN6iVBcgg3Cf2uHHDPPHwEoPfH5Vgzow45FAwfENsWjcZrk26iciXRAcpnCsm77hXBSdwXzpaLZnFNaXhTwM3grfVrdwHFUMujMdtAKgyFAoreenLyyRRdvpNptXYmuAQwmG2LrBwLZrpsEsR5Papemmt",
+          "type": "DataIntegrityProof",
+          "verificationMethod": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1"
+        },
+        "type": [
+          "VerifiableCredential",
+          "BlockcertsCredential"
+        ]
+      },
+      "altered": {
+        "@context": [
+          "https://www.w3.org/2018/credentials/v1",
+          {
+            "completedOn": {
+              "@id": "urn:sifc:vocab:completedOn",
+              "@type": "http://www.w3.org/2001/XMLSchema#date"
+            },
+            "course": {
+              "@id": "urn:sifc:vocab:course"
+            },
+            "finalGrade": {
+              "@id": "urn:sifc:vocab:finalGrade",
+              "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+            },
+            "hours": {
+              "@id": "urn:sifc:vocab:hours",
+              "@type": "http://www.w3.org/2001/XMLSchema#integer"
+            },
+            "section": {
+              "@id": "urn:sifc:vocab:section"
+            }
+          },
+          {
+            "@vocab": "http://fallback.org/"
+          },
+          "https://w3id.org/security/data-integrity/v2",
+          "https://w3id.org/blockcerts/v3.1"
+        ],
+        "credentialSubject": {
+          "course": {
+            "completedOn": "2026-10-23",
+            "hours": 56,
+            "id": "urn:sifc:course:BC-104",
+            "name": "Transacciones y verificacion en Bitcoin",
+            "section": {
+              "id": "urn:sifc:section:DEMO-2026",
+              "name": "Exposicion academica - datos ficticios"
+            }
+          },
+          "finalGrade": "20.0",
+          "id": "urn:sifc:student:DEMO-2026-020",
+          "name": "Victor Navarro Demo"
+        },
+        "id": "urn:uuid:68e7d214-b8f9-4ddf-ba9e-3bfaf0f5457b",
+        "issuanceDate": "2026-10-29T17:42:56.062741Z",
+        "issuer": {
+          "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+          "name": "Laboratorio academico Blockchain - UNSM (demostracion)"
+        },
+        "name": "Certificado de aprobacion: Transacciones y verificacion en Bitcoin",
+        "proof": {
+          "created": "2026-10-29T17:43:27Z",
+          "cryptosuite": "merkle-proof-2019",
+          "id": "urn:uuid:f76ef6b2-a15a-41be-a1c8-74815cf6c3e4",
+          "proofPurpose": "assertionMethod",
+          "proofValue": "z4zvrPUULnHmaio3ME3aEdvc98dbhsk7PVrLcggdBMzjMPMmTYCjoQUxEkuJhLG2FThuW78G3eMdxhEHHiiWvaGKKBrGhnegqCw3KvxtVHbuAiZeVZJjw5WCQ1Yprv8N15ysGA6odjqsZd5rptcywJxi8Q48Cdhe9cgBLtAJ69UjpHATs44djEMbUtp9yPjqRYswcL3UKNce6DMVgHmYhm4BoZT8P8W4kKGPUt8eJYMf9QpBGUgKmeespKAN6iVBcgg3Cf2uHHDPPHwEoPfH5Vgzow45FAwfENsWjcZrk26iciXRAcpnCsm77hXBSdwXzpaLZnFNaXhTwM3grfVrdwHFUMujMdtAKgyFAoreenLyyRRdvpNptXYmuAQwmG2LrBwLZrpsEsR5Papemmt",
+          "type": "DataIntegrityProof",
+          "verificationMethod": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1"
+        },
+        "type": [
+          "VerifiableCredential",
+          "BlockcertsCredential"
+        ]
+      },
+      "original_hash": "c0f230b93deeac4824b8aa4e9924e985cb33a01f9c7731c43e68ee66acc53c83",
+      "altered_hash": "930dbc1ae6b725f9b9f3524e5510aebbf8e1fe15a868a22f343414a491b68bb6",
+      "anchored_hash": "c0f230b93deeac4824b8aa4e9924e985cb33a01f9c7731c43e68ee66acc53c83",
+      "merkle_root": "82fd6742b76a3a8c272234fbfbaada5646dfe5e144d8f8adfdf9a0620198c074",
+      "transaction_id": "f8bb9b60c9fe53a4f18bcb6b0b320bcac05b396516f80bb32d35a6e7e9257173",
+      "original_report": {
+        "certificate_id": "68e7d214-b8f9-4ddf-ba9e-3bfaf0f5457b",
+        "network": "bitcoin_testnet3",
+        "checked_at": "2026-10-29T17:47:52.394033+00:00",
+        "valid": true,
+        "checks": [
+          {
+            "id": "format",
+            "label": "Documento registrado",
+            "status": "pass",
+            "detail": "Identificador y contextos del documento registrado"
+          },
+          {
+            "id": "document_hash",
+            "label": "Integridad del contenido",
+            "status": "pass",
+            "detail": "Hash recalculado: c0f230b93deeac4824b8aa4e9924e985cb33a01f9c7731c43e68ee66acc53c83"
+          },
+          {
+            "id": "merkle",
+            "label": "Pertenencia al arbol de Merkle",
+            "status": "pass",
+            "detail": "Raiz calculada: 82fd6742b76a3a8c272234fbfbaada5646dfe5e144d8f8adfdf9a0620198c074"
+          },
+          {
+            "id": "network",
+            "label": "Red publica de pruebas",
+            "status": "pass",
+            "detail": "Solo Bitcoin Testnet3; las pruebas mockchain no son validas"
+          },
+          {
+            "id": "anchor",
+            "label": "Raiz registrada en Bitcoin",
+            "status": "pass",
+            "detail": "OP_RETURN contiene exactamente la raiz de Merkle"
+          },
+          {
+            "id": "signatures",
+            "label": "Firmas de la transaccion",
+            "status": "pass",
+            "detail": "Firmas Bitcoin comprobadas sobre la transaccion y sus salidas previas"
+          },
+          {
+            "id": "confirmations",
+            "label": "Confirmaciones de red",
+            "status": "pass",
+            "detail": "8 confirmaciones"
+          },
+          {
+            "id": "issuer",
+            "label": "Emisor publico autorizado",
+            "status": "pass",
+            "detail": "Perfil HTTPS, metodo autorizado y direccion que firma la transaccion"
+          }
+        ],
+        "transaction_id": "f8bb9b60c9fe53a4f18bcb6b0b320bcac05b396516f80bb32d35a6e7e9257173",
+        "confirmations": 8,
+        "scope": "Integridad, Merkle, anclaje, firmas Bitcoin y emisor configurado. No valida la aprobacion academica ni revocacion.",
+        "provider": "https://blockstream.info/testnet/api"
+      },
+      "altered_report": {
+        "certificate_id": "68e7d214-b8f9-4ddf-ba9e-3bfaf0f5457b",
+        "network": "bitcoin_testnet3",
+        "checked_at": "2026-10-29T18:13:49.074834+00:00",
+        "valid": false,
+        "checks": [
+          {
+            "id": "format",
+            "label": "Documento registrado",
+            "status": "pass",
+            "detail": "Identificador y contextos del documento registrado"
+          },
+          {
+            "id": "document_hash",
+            "label": "Integridad del contenido",
+            "status": "fail",
+            "detail": "Hash recalculado: 930dbc1ae6b725f9b9f3524e5510aebbf8e1fe15a868a22f343414a491b68bb6"
+          }
+        ],
+        "transaction_id": null,
+        "confirmations": 0,
+        "scope": "Integridad, Merkle, anclaje, firmas Bitcoin y emisor configurado. No valida la aprobacion academica ni revocacion.",
+        "provider": "https://blockstream.info/testnet/api"
+      },
+      "files": {
+        "original.json": "comparisons/caso-1/original.json",
+        "alterado.json": "comparisons/caso-1/alterado.json",
+        "original.html": "comparisons/caso-1/original.html",
+        "alterado.html": "comparisons/caso-1/alterado.html",
+        "original-verificacion.json": "comparisons/caso-1/original-verificacion.json",
+        "alterado-verificacion.json": "comparisons/caso-1/alterado-verificacion.json"
+      }
+    },
+    {
+      "id": "caso-2",
+      "certificate_id": "5cd904b7-be4d-4bc3-b400-c4917a52d959",
+      "student": "Olivia Salas Demo",
+      "course": "Arboles de Merkle y credenciales verificables",
+      "field": "Nombre del estudiante",
+      "before": "Olivia Salas Demo",
+      "after": "Identidad sustituida Demo",
+      "original": {
+        "@context": [
+          "https://www.w3.org/2018/credentials/v1",
+          {
+            "completedOn": {
+              "@id": "urn:sifc:vocab:completedOn",
+              "@type": "http://www.w3.org/2001/XMLSchema#date"
+            },
+            "course": {
+              "@id": "urn:sifc:vocab:course"
+            },
+            "finalGrade": {
+              "@id": "urn:sifc:vocab:finalGrade",
+              "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+            },
+            "hours": {
+              "@id": "urn:sifc:vocab:hours",
+              "@type": "http://www.w3.org/2001/XMLSchema#integer"
+            },
+            "section": {
+              "@id": "urn:sifc:vocab:section"
+            }
+          },
+          {
+            "@vocab": "http://fallback.org/"
+          },
+          "https://w3id.org/security/data-integrity/v2",
+          "https://w3id.org/blockcerts/v3.1"
+        ],
+        "credentialSubject": {
+          "course": {
+            "completedOn": "2026-10-22",
+            "hours": 40,
+            "id": "urn:sifc:course:BC-103",
+            "name": "Arboles de Merkle y credenciales verificables",
+            "section": {
+              "id": "urn:sifc:section:DEMO-2026",
+              "name": "Exposicion academica - datos ficticios"
+            }
+          },
+          "finalGrade": "14.5",
+          "id": "urn:sifc:student:DEMO-2026-015",
+          "name": "Olivia Salas Demo"
+        },
+        "id": "urn:uuid:5cd904b7-be4d-4bc3-b400-c4917a52d959",
+        "issuanceDate": "2026-10-29T17:42:55.990634Z",
+        "issuer": {
+          "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+          "name": "Laboratorio academico Blockchain - UNSM (demostracion)"
+        },
+        "name": "Certificado de aprobacion: Arboles de Merkle y credenciales verificables",
+        "proof": {
+          "created": "2026-10-29T17:44:43Z",
+          "cryptosuite": "merkle-proof-2019",
+          "id": "urn:uuid:7daec655-49aa-4587-8ab4-ed3b68d0daac",
+          "proofPurpose": "assertionMethod",
+          "proofValue": "z4zvrPUULnHmaio2X6DEYZYojvkMkkFg2p7WR8EkcaR9ubbkQ5S4M929SYcSARaxawWRLSP8cTA9egBCdA41aS42pPk9w7LWzJrjym8aVkRnejVohh9gUdEGLh3yfGxwf8abhzN8R49mLTNh7jCKPtsNnfsJHaWteMQkawEmydKzTRr97qUygzgoPYgm41KDKbu2dppdd1TRCGXzPNRpcGbzLX6mxCf7VTS7icrgZZisj39ChrofB7YP8tP8h3wnmNjNdxGzMG5dbYrNV2nKVcnsCCqVk1TadS5jPF6rhrVTwXnwB4NKb2XkbCnCPDSXtiRK9KqmWfw4XybtsHKvzjoJmC7RogNpY1MSMHpQAfy5UritCdwjW3WZGubeSYhZHd6am3CNDkQUrBX6VRk",
+          "type": "DataIntegrityProof",
+          "verificationMethod": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1"
+        },
+        "type": [
+          "VerifiableCredential",
+          "BlockcertsCredential"
+        ]
+      },
+      "altered": {
+        "@context": [
+          "https://www.w3.org/2018/credentials/v1",
+          {
+            "completedOn": {
+              "@id": "urn:sifc:vocab:completedOn",
+              "@type": "http://www.w3.org/2001/XMLSchema#date"
+            },
+            "course": {
+              "@id": "urn:sifc:vocab:course"
+            },
+            "finalGrade": {
+              "@id": "urn:sifc:vocab:finalGrade",
+              "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+            },
+            "hours": {
+              "@id": "urn:sifc:vocab:hours",
+              "@type": "http://www.w3.org/2001/XMLSchema#integer"
+            },
+            "section": {
+              "@id": "urn:sifc:vocab:section"
+            }
+          },
+          {
+            "@vocab": "http://fallback.org/"
+          },
+          "https://w3id.org/security/data-integrity/v2",
+          "https://w3id.org/blockcerts/v3.1"
+        ],
+        "credentialSubject": {
+          "course": {
+            "completedOn": "2026-10-22",
+            "hours": 40,
+            "id": "urn:sifc:course:BC-103",
+            "name": "Arboles de Merkle y credenciales verificables",
+            "section": {
+              "id": "urn:sifc:section:DEMO-2026",
+              "name": "Exposicion academica - datos ficticios"
+            }
+          },
+          "finalGrade": "14.5",
+          "id": "urn:sifc:student:DEMO-2026-015",
+          "name": "Identidad sustituida Demo"
+        },
+        "id": "urn:uuid:5cd904b7-be4d-4bc3-b400-c4917a52d959",
+        "issuanceDate": "2026-10-29T17:42:55.990634Z",
+        "issuer": {
+          "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+          "name": "Laboratorio academico Blockchain - UNSM (demostracion)"
+        },
+        "name": "Certificado de aprobacion: Arboles de Merkle y credenciales verificables",
+        "proof": {
+          "created": "2026-10-29T17:44:43Z",
+          "cryptosuite": "merkle-proof-2019",
+          "id": "urn:uuid:7daec655-49aa-4587-8ab4-ed3b68d0daac",
+          "proofPurpose": "assertionMethod",
+          "proofValue": "z4zvrPUULnHmaio2X6DEYZYojvkMkkFg2p7WR8EkcaR9ubbkQ5S4M929SYcSARaxawWRLSP8cTA9egBCdA41aS42pPk9w7LWzJrjym8aVkRnejVohh9gUdEGLh3yfGxwf8abhzN8R49mLTNh7jCKPtsNnfsJHaWteMQkawEmydKzTRr97qUygzgoPYgm41KDKbu2dppdd1TRCGXzPNRpcGbzLX6mxCf7VTS7icrgZZisj39ChrofB7YP8tP8h3wnmNjNdxGzMG5dbYrNV2nKVcnsCCqVk1TadS5jPF6rhrVTwXnwB4NKb2XkbCnCPDSXtiRK9KqmWfw4XybtsHKvzjoJmC7RogNpY1MSMHpQAfy5UritCdwjW3WZGubeSYhZHd6am3CNDkQUrBX6VRk",
+          "type": "DataIntegrityProof",
+          "verificationMethod": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1"
+        },
+        "type": [
+          "VerifiableCredential",
+          "BlockcertsCredential"
+        ]
+      },
+      "original_hash": "3345a7e0592d483e8c6691a4ce83237f0b1421f788ea78f6192ac6c97265538c",
+      "altered_hash": "b79d7e4460dd9ef0cdbf16e3d45b4378d80c0819d84f95ee725910abbef7e656",
+      "anchored_hash": "3345a7e0592d483e8c6691a4ce83237f0b1421f788ea78f6192ac6c97265538c",
+      "merkle_root": "c886f16f93331c9e005f94884ea7abbb9ac8918cf5b39159b95b82208d0606ad",
+      "transaction_id": "df9b6b6ddbae25fea36f40d8c91ffab9c6071533521f8372485bde929e8952c3",
+      "original_report": {
+        "certificate_id": "5cd904b7-be4d-4bc3-b400-c4917a52d959",
+        "network": "bitcoin_testnet3",
+        "checked_at": "2026-10-29T17:48:23.971471+00:00",
+        "valid": true,
+        "checks": [
+          {
+            "id": "format",
+            "label": "Documento registrado",
+            "status": "pass",
+            "detail": "Identificador y contextos del documento registrado"
+          },
+          {
+            "id": "document_hash",
+            "label": "Integridad del contenido",
+            "status": "pass",
+            "detail": "Hash recalculado: 3345a7e0592d483e8c6691a4ce83237f0b1421f788ea78f6192ac6c97265538c"
+          },
+          {
+            "id": "merkle",
+            "label": "Pertenencia al arbol de Merkle",
+            "status": "pass",
+            "detail": "Raiz calculada: c886f16f93331c9e005f94884ea7abbb9ac8918cf5b39159b95b82208d0606ad"
+          },
+          {
+            "id": "network",
+            "label": "Red publica de pruebas",
+            "status": "pass",
+            "detail": "Solo Bitcoin Testnet3; las pruebas mockchain no son validas"
+          },
+          {
+            "id": "anchor",
+            "label": "Raiz registrada en Bitcoin",
+            "status": "pass",
+            "detail": "OP_RETURN contiene exactamente la raiz de Merkle"
+          },
+          {
+            "id": "signatures",
+            "label": "Firmas de la transaccion",
+            "status": "pass",
+            "detail": "Firmas Bitcoin comprobadas sobre la transaccion y sus salidas previas"
+          },
+          {
+            "id": "confirmations",
+            "label": "Confirmaciones de red",
+            "status": "pass",
+            "detail": "2 confirmaciones"
+          },
+          {
+            "id": "issuer",
+            "label": "Emisor publico autorizado",
+            "status": "pass",
+            "detail": "Perfil HTTPS, metodo autorizado y direccion que firma la transaccion"
+          }
+        ],
+        "transaction_id": "df9b6b6ddbae25fea36f40d8c91ffab9c6071533521f8372485bde929e8952c3",
+        "confirmations": 2,
+        "scope": "Integridad, Merkle, anclaje, firmas Bitcoin y emisor configurado. No valida la aprobacion academica ni revocacion.",
+        "provider": "https://blockstream.info/testnet/api"
+      },
+      "altered_report": {
+        "certificate_id": "5cd904b7-be4d-4bc3-b400-c4917a52d959",
+        "network": "bitcoin_testnet3",
+        "checked_at": "2026-10-29T18:13:49.109060+00:00",
+        "valid": false,
+        "checks": [
+          {
+            "id": "format",
+            "label": "Documento registrado",
+            "status": "pass",
+            "detail": "Identificador y contextos del documento registrado"
+          },
+          {
+            "id": "document_hash",
+            "label": "Integridad del contenido",
+            "status": "fail",
+            "detail": "Hash recalculado: b79d7e4460dd9ef0cdbf16e3d45b4378d80c0819d84f95ee725910abbef7e656"
+          }
+        ],
+        "transaction_id": null,
+        "confirmations": 0,
+        "scope": "Integridad, Merkle, anclaje, firmas Bitcoin y emisor configurado. No valida la aprobacion academica ni revocacion.",
+        "provider": "https://blockstream.info/testnet/api"
+      },
+      "files": {
+        "original.json": "comparisons/caso-2/original.json",
+        "alterado.json": "comparisons/caso-2/alterado.json",
+        "original.html": "comparisons/caso-2/original.html",
+        "alterado.html": "comparisons/caso-2/alterado.html",
+        "original-verificacion.json": "comparisons/caso-2/original-verificacion.json",
+        "alterado-verificacion.json": "comparisons/caso-2/alterado-verificacion.json"
+      }
+    },
+    {
+      "id": "caso-3",
+      "certificate_id": "1c8b95ec-ee98-41ef-a561-37f77f004d61",
+      "student": "Elena Flores Demo",
+      "course": "Fundamentos de blockchain",
+      "field": "Nombre del curso",
+      "before": "Fundamentos de blockchain",
+      "after": "Curso sustituido: Auditoría de contratos",
+      "original": {
+        "@context": [
+          "https://www.w3.org/2018/credentials/v1",
+          {
+            "completedOn": {
+              "@id": "urn:sifc:vocab:completedOn",
+              "@type": "http://www.w3.org/2001/XMLSchema#date"
+            },
+            "course": {
+              "@id": "urn:sifc:vocab:course"
+            },
+            "finalGrade": {
+              "@id": "urn:sifc:vocab:finalGrade",
+              "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+            },
+            "hours": {
+              "@id": "urn:sifc:vocab:hours",
+              "@type": "http://www.w3.org/2001/XMLSchema#integer"
+            },
+            "section": {
+              "@id": "urn:sifc:vocab:section"
+            }
+          },
+          {
+            "@vocab": "http://fallback.org/"
+          },
+          "https://w3id.org/security/data-integrity/v2",
+          "https://w3id.org/blockcerts/v3.1"
+        ],
+        "credentialSubject": {
+          "course": {
+            "completedOn": "2026-10-20",
+            "hours": 48,
+            "id": "urn:sifc:course:BC-101",
+            "name": "Fundamentos de blockchain",
+            "section": {
+              "id": "urn:sifc:section:DEMO-2026",
+              "name": "Exposicion academica - datos ficticios"
+            }
+          },
+          "finalGrade": "16.0",
+          "id": "urn:sifc:student:DEMO-2026-005",
+          "name": "Elena Flores Demo"
+        },
+        "id": "urn:uuid:1c8b95ec-ee98-41ef-a561-37f77f004d61",
+        "issuanceDate": "2026-10-29T17:42:55.876891Z",
+        "issuer": {
+          "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+          "name": "Laboratorio academico Blockchain - UNSM (demostracion)"
+        },
+        "name": "Certificado de aprobacion: Fundamentos de blockchain",
+        "proof": {
+          "created": "2026-10-29T17:43:00Z",
+          "cryptosuite": "merkle-proof-2019",
+          "id": "urn:uuid:808ea3de-f0de-41ab-821b-be592b7c37ae",
+          "proofPurpose": "assertionMethod",
+          "proofValue": "z4zvrPUULnHmaio8c4fS2XvfLiVacjrVFpHsC8EVzztuJagHyRrsr9bvHBHrGFtUHLDiSLEn7xdU5THgUPjARfXB8Gsb2WHuKwAURHL6K1jAD93o47WeNVTn36DUFJWkt6hcoLobFqxzV39XicL3D9rRZ9d9Vnt2fEwcvEEaHM3pPrLXn9NGNjGJfB2GyPXNkP72NDNNWtnJZhtuZci4sTETWPKxat7T415xbfk9BQY4fFpBDbAYBPNfjVcznd6M1enANzUKBdjaP3eFfBJ7fDXCVie7HPWZsNWqfpBzGvXWCA3f3mbLRqZDeryRBCAUgi59HHNm2Ln1U5jYeYjmEc4c92PJwQavDRNu1rWjuyzaCqwRuwWsJMW3to3GehdJis4D9Ap6AfnDYRJW5Fe",
+          "type": "DataIntegrityProof",
+          "verificationMethod": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1"
+        },
+        "type": [
+          "VerifiableCredential",
+          "BlockcertsCredential"
+        ]
+      },
+      "altered": {
+        "@context": [
+          "https://www.w3.org/2018/credentials/v1",
+          {
+            "completedOn": {
+              "@id": "urn:sifc:vocab:completedOn",
+              "@type": "http://www.w3.org/2001/XMLSchema#date"
+            },
+            "course": {
+              "@id": "urn:sifc:vocab:course"
+            },
+            "finalGrade": {
+              "@id": "urn:sifc:vocab:finalGrade",
+              "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+            },
+            "hours": {
+              "@id": "urn:sifc:vocab:hours",
+              "@type": "http://www.w3.org/2001/XMLSchema#integer"
+            },
+            "section": {
+              "@id": "urn:sifc:vocab:section"
+            }
+          },
+          {
+            "@vocab": "http://fallback.org/"
+          },
+          "https://w3id.org/security/data-integrity/v2",
+          "https://w3id.org/blockcerts/v3.1"
+        ],
+        "credentialSubject": {
+          "course": {
+            "completedOn": "2026-10-20",
+            "hours": 48,
+            "id": "urn:sifc:course:BC-101",
+            "name": "Curso sustituido: Auditoría de contratos",
+            "section": {
+              "id": "urn:sifc:section:DEMO-2026",
+              "name": "Exposicion academica - datos ficticios"
+            }
+          },
+          "finalGrade": "16.0",
+          "id": "urn:sifc:student:DEMO-2026-005",
+          "name": "Elena Flores Demo"
+        },
+        "id": "urn:uuid:1c8b95ec-ee98-41ef-a561-37f77f004d61",
+        "issuanceDate": "2026-10-29T17:42:55.876891Z",
+        "issuer": {
+          "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+          "name": "Laboratorio academico Blockchain - UNSM (demostracion)"
+        },
+        "name": "Certificado de aprobacion: Fundamentos de blockchain",
+        "proof": {
+          "created": "2026-10-29T17:43:00Z",
+          "cryptosuite": "merkle-proof-2019",
+          "id": "urn:uuid:808ea3de-f0de-41ab-821b-be592b7c37ae",
+          "proofPurpose": "assertionMethod",
+          "proofValue": "z4zvrPUULnHmaio8c4fS2XvfLiVacjrVFpHsC8EVzztuJagHyRrsr9bvHBHrGFtUHLDiSLEn7xdU5THgUPjARfXB8Gsb2WHuKwAURHL6K1jAD93o47WeNVTn36DUFJWkt6hcoLobFqxzV39XicL3D9rRZ9d9Vnt2fEwcvEEaHM3pPrLXn9NGNjGJfB2GyPXNkP72NDNNWtnJZhtuZci4sTETWPKxat7T415xbfk9BQY4fFpBDbAYBPNfjVcznd6M1enANzUKBdjaP3eFfBJ7fDXCVie7HPWZsNWqfpBzGvXWCA3f3mbLRqZDeryRBCAUgi59HHNm2Ln1U5jYeYjmEc4c92PJwQavDRNu1rWjuyzaCqwRuwWsJMW3to3GehdJis4D9Ap6AfnDYRJW5Fe",
+          "type": "DataIntegrityProof",
+          "verificationMethod": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1"
+        },
+        "type": [
+          "VerifiableCredential",
+          "BlockcertsCredential"
+        ]
+      },
+      "original_hash": "02d37ca7c8194ae150fdf99b51e08738366565ccaf83f64923cf90f899b698c2",
+      "altered_hash": "d85ded534e642145c9cc45a606e5b50855da6ee5cfac5f92d99587827bc418a2",
+      "anchored_hash": "02d37ca7c8194ae150fdf99b51e08738366565ccaf83f64923cf90f899b698c2",
+      "merkle_root": "3142f4e14102cdd436a115bbef3b3315b7712e519d8f55fcf938d83ab3c07475",
+      "transaction_id": "d964269817dd0df4d4d2596fe9f61d5463d698a46f8af44ce66d0122d7b0c889",
+      "original_report": {
+        "certificate_id": "1c8b95ec-ee98-41ef-a561-37f77f004d61",
+        "network": "bitcoin_testnet3",
+        "checked_at": "2026-10-29T17:49:30.788905+00:00",
+        "valid": true,
+        "checks": [
+          {
+            "id": "format",
+            "label": "Documento registrado",
+            "status": "pass",
+            "detail": "Identificador y contextos del documento registrado"
+          },
+          {
+            "id": "document_hash",
+            "label": "Integridad del contenido",
+            "status": "pass",
+            "detail": "Hash recalculado: 02d37ca7c8194ae150fdf99b51e08738366565ccaf83f64923cf90f899b698c2"
+          },
+          {
+            "id": "merkle",
+            "label": "Pertenencia al arbol de Merkle",
+            "status": "pass",
+            "detail": "Raiz calculada: 3142f4e14102cdd436a115bbef3b3315b7712e519d8f55fcf938d83ab3c07475"
+          },
+          {
+            "id": "network",
+            "label": "Red publica de pruebas",
+            "status": "pass",
+            "detail": "Solo Bitcoin Testnet3; las pruebas mockchain no son validas"
+          },
+          {
+            "id": "anchor",
+            "label": "Raiz registrada en Bitcoin",
+            "status": "pass",
+            "detail": "OP_RETURN contiene exactamente la raiz de Merkle"
+          },
+          {
+            "id": "signatures",
+            "label": "Firmas de la transaccion",
+            "status": "pass",
+            "detail": "Firmas Bitcoin comprobadas sobre la transaccion y sus salidas previas"
+          },
+          {
+            "id": "confirmations",
+            "label": "Confirmaciones de red",
+            "status": "pass",
+            "detail": "9 confirmaciones"
+          },
+          {
+            "id": "issuer",
+            "label": "Emisor publico autorizado",
+            "status": "pass",
+            "detail": "Perfil HTTPS, metodo autorizado y direccion que firma la transaccion"
+          }
+        ],
+        "transaction_id": "d964269817dd0df4d4d2596fe9f61d5463d698a46f8af44ce66d0122d7b0c889",
+        "confirmations": 9,
+        "scope": "Integridad, Merkle, anclaje, firmas Bitcoin y emisor configurado. No valida la aprobacion academica ni revocacion.",
+        "provider": "https://blockstream.info/testnet/api"
+      },
+      "altered_report": {
+        "certificate_id": "1c8b95ec-ee98-41ef-a561-37f77f004d61",
+        "network": "bitcoin_testnet3",
+        "checked_at": "2026-10-29T18:13:49.134753+00:00",
+        "valid": false,
+        "checks": [
+          {
+            "id": "format",
+            "label": "Documento registrado",
+            "status": "pass",
+            "detail": "Identificador y contextos del documento registrado"
+          },
+          {
+            "id": "document_hash",
+            "label": "Integridad del contenido",
+            "status": "fail",
+            "detail": "Hash recalculado: d85ded534e642145c9cc45a606e5b50855da6ee5cfac5f92d99587827bc418a2"
+          }
+        ],
+        "transaction_id": null,
+        "confirmations": 0,
+        "scope": "Integridad, Merkle, anclaje, firmas Bitcoin y emisor configurado. No valida la aprobacion academica ni revocacion.",
+        "provider": "https://blockstream.info/testnet/api"
+      },
+      "files": {
+        "original.json": "comparisons/caso-3/original.json",
+        "alterado.json": "comparisons/caso-3/alterado.json",
+        "original.html": "comparisons/caso-3/original.html",
+        "alterado.html": "comparisons/caso-3/alterado.html",
+        "original-verificacion.json": "comparisons/caso-3/original-verificacion.json",
+        "alterado-verificacion.json": "comparisons/caso-3/alterado-verificacion.json"
+      }
+    }
+  ]
+}

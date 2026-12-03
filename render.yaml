@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: sifc-blockchain-clase
+    runtime: python
+    plan: free
+    buildCommand: pip install --no-deps -r requirements-classroom.lock.txt
+    startCommand: python scripts/start_cloud.py
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.11
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: false
+      - key: API_KEY
+        generateValue: true
+      - key: WORKER_ENABLED
+        value: false
+      - key: ISSUANCE_MODE
+        value: prepare
+      - key: ISSUER_PROFILE_URL
+        value: https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json
+      - key: ISSUER_VERIFICATION_METHOD
+        value: https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1

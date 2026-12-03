@@ -1,0 +1,65 @@
+{
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    {
+      "completedOn": {
+        "@id": "urn:sifc:vocab:completedOn",
+        "@type": "http://www.w3.org/2001/XMLSchema#date"
+      },
+      "course": {
+        "@id": "urn:sifc:vocab:course"
+      },
+      "finalGrade": {
+        "@id": "urn:sifc:vocab:finalGrade",
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "hours": {
+        "@id": "urn:sifc:vocab:hours",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "section": {
+        "@id": "urn:sifc:vocab:section"
+      }
+    },
+    {
+      "@vocab": "http://fallback.org/"
+    },
+    "https://w3id.org/security/data-integrity/v2",
+    "https://w3id.org/blockcerts/v3.1"
+  ],
+  "credentialSubject": {
+    "course": {
+      "completedOn": "2026-10-23",
+      "hours": 56,
+      "id": "urn:sifc:course:BC-104",
+      "name": "Transacciones y verificacion en Bitcoin",
+      "section": {
+        "id": "urn:sifc:section:DEMO-2026",
+        "name": "Exposicion academica - datos ficticios"
+      }
+    },
+    "finalGrade": "16.0",
+    "id": "urn:sifc:student:DEMO-2026-018",
+    "name": "Sergio Aguilar Demo"
+  },
+  "id": "urn:uuid:c4afefaa-5fc4-468e-97ba-4572fbe36d79",
+  "issuanceDate": "2026-10-29T17:42:56.058869Z",
+  "issuer": {
+    "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+    "name": "Laboratorio academico Blockchain - UNSM (demostracion)"
+  },
+  "name": "Certificado de aprobacion: Transacciones y verificacion en Bitcoin",
+  "proof": {
+    "created": "2026-10-29T17:43:27Z",
+    "cryptosuite": "merkle-proof-2019",
+    "id": "urn:uuid:7d7f002e-9940-4e60-9ea4-1612cd86b255",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "z9j4WYFs4MLN4qYeM7JaTuJFHzG2w3PEfRjFJGwAmrnfUSwZpNh8X2huyx5yq2RFErBLUzXQXRn1mvC4gXuJzjtchDkWyfRoxFnfPkprp8TkYXkWpJnSdfp3ak6bg27LfTLx9WhLbtdMgam8LrBsfJTxSWCAQFHjwShGMajzm2vjeENvsfzvWfKmvhiDaVArGTbr4XdMBXJEbVqHLngTYS3pVWFR8tURzN29BP4EVPjnEKKpCv88zAc4mKjqdNtxv2k4iTJ6WwVW3cDDDroGxzEt2FHbUkA6J4GS21ubdHVDJXE8YbEcAU67sTiCWwTME4Bf8cNudv4JHfYHqroCpkzGUugP8uqysgncZi5W247KwMSFqSc65k3T7BYKvSRYhYQoTCFGgLzpqot23iCuFAxihN4S6oN4M3BmUjicLi3w4hcnqLFFT8i6Doq1qH2dCnYrnzcm4tFP7gbLaQgPB48B4JAVBirSzSsDuTdvAkYcLf5tFLRUjgfsVLwAMdjyQKcMm5NsMNLdtt6AVk1r6q17ENEUVfKQiuJDQrdAhseF2QKxwmCiYnskcaeLysYRNQUGdGrhLEi2XYikwL",
+    "type": "DataIntegrityProof",
+    "verificationMethod": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1"
+  },
+  "type": [
+    "VerifiableCredential",
+    "BlockcertsCredential"
+  ]
+}

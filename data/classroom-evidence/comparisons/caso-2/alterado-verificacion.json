@@ -1,0 +1,24 @@
+{
+  "certificate_id": "5cd904b7-be4d-4bc3-b400-c4917a52d959",
+  "network": "bitcoin_testnet3",
+  "checked_at": "2026-10-29T18:13:49.109060+00:00",
+  "valid": false,
+  "checks": [
+    {
+      "id": "format",
+      "label": "Documento registrado",
+      "status": "pass",
+      "detail": "Identificador y contextos del documento registrado"
+    },
+    {
+      "id": "document_hash",
+      "label": "Integridad del contenido",
+      "status": "fail",
+      "detail": "Hash recalculado: b79d7e4460dd9ef0cdbf16e3d45b4378d80c0819d84f95ee725910abbef7e656"
+    }
+  ],
+  "transaction_id": null,
+  "confirmations": 0,
+  "scope": "Integridad, Merkle, anclaje, firmas Bitcoin y emisor configurado. No valida la aprobacion academica ni revocacion.",
+  "provider": "https://blockstream.info/testnet/api"
+}

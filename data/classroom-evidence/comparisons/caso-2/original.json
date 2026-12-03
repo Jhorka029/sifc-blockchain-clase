@@ -1,0 +1,65 @@
+{
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1",
+    {
+      "completedOn": {
+        "@id": "urn:sifc:vocab:completedOn",
+        "@type": "http://www.w3.org/2001/XMLSchema#date"
+      },
+      "course": {
+        "@id": "urn:sifc:vocab:course"
+      },
+      "finalGrade": {
+        "@id": "urn:sifc:vocab:finalGrade",
+        "@type": "http://www.w3.org/2001/XMLSchema#decimal"
+      },
+      "hours": {
+        "@id": "urn:sifc:vocab:hours",
+        "@type": "http://www.w3.org/2001/XMLSchema#integer"
+      },
+      "section": {
+        "@id": "urn:sifc:vocab:section"
+      }
+    },
+    {
+      "@vocab": "http://fallback.org/"
+    },
+    "https://w3id.org/security/data-integrity/v2",
+    "https://w3id.org/blockcerts/v3.1"
+  ],
+  "credentialSubject": {
+    "course": {
+      "completedOn": "2026-10-22",
+      "hours": 40,
+      "id": "urn:sifc:course:BC-103",
+      "name": "Arboles de Merkle y credenciales verificables",
+      "section": {
+        "id": "urn:sifc:section:DEMO-2026",
+        "name": "Exposicion academica - datos ficticios"
+      }
+    },
+    "finalGrade": "14.5",
+    "id": "urn:sifc:student:DEMO-2026-015",
+    "name": "Olivia Salas Demo"
+  },
+  "id": "urn:uuid:5cd904b7-be4d-4bc3-b400-c4917a52d959",
+  "issuanceDate": "2026-10-29T17:42:55.990634Z",
+  "issuer": {
+    "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+    "name": "Laboratorio academico Blockchain - UNSM (demostracion)"
+  },
+  "name": "Certificado de aprobacion: Arboles de Merkle y credenciales verificables",
+  "proof": {
+    "created": "2026-10-29T17:44:43Z",
+    "cryptosuite": "merkle-proof-2019",
+    "id": "urn:uuid:7daec655-49aa-4587-8ab4-ed3b68d0daac",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "z4zvrPUULnHmaio2X6DEYZYojvkMkkFg2p7WR8EkcaR9ubbkQ5S4M929SYcSARaxawWRLSP8cTA9egBCdA41aS42pPk9w7LWzJrjym8aVkRnejVohh9gUdEGLh3yfGxwf8abhzN8R49mLTNh7jCKPtsNnfsJHaWteMQkawEmydKzTRr97qUygzgoPYgm41KDKbu2dppdd1TRCGXzPNRpcGbzLX6mxCf7VTS7icrgZZisj39ChrofB7YP8tP8h3wnmNjNdxGzMG5dbYrNV2nKVcnsCCqVk1TadS5jPF6rhrVTwXnwB4NKb2XkbCnCPDSXtiRK9KqmWfw4XybtsHKvzjoJmC7RogNpY1MSMHpQAfy5UritCdwjW3WZGubeSYhZHd6am3CNDkQUrBX6VRk",
+    "type": "DataIntegrityProof",
+    "verificationMethod": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1"
+  },
+  "type": [
+    "VerifiableCredential",
+    "BlockcertsCredential"
+  ]
+}
