@@ -1,0 +1,28 @@
+{
+  "@context": [
+    "https://w3id.org/openbadges/v2",
+    "https://w3id.org/blockcerts/v3"
+  ],
+  "type": "Profile",
+  "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+  "name": "Laboratorio academico Blockchain - UNSM (demostracion)",
+  "url": "https://sifc.solanoafk.com/",
+  "publicKey": [
+    {
+      "id": "ecdsa-koblitz-pubkey:mfeghwxX2ZDSxPVVy7WGuTvTjmJaf4b48e",
+      "created": "2026-10-29T16:30:14.815728Z"
+    }
+  ],
+  "verificationMethod": [
+    {
+      "id": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1",
+      "type": "EcdsaSecp256k1VerificationKey2019",
+      "controller": "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json",
+      "publicKeyHex": "02709459cdef5a6bc8b2177d5c61e89e7252146f9c8981cc1a609be3e988044fa7"
+    }
+  ],
+  "assertionMethod": [
+    "https://gist.githubusercontent.com/Jhorka029/c21d07637163dea21aa5f2ccfd2546fb/raw/issuer-testnet.json#testnet-key-1"
+  ],
+  "description": "Emisor de prueba para exposicion de clase. Datos ficticios; no acredita estudios oficiales."
+}
